@@ -17,7 +17,6 @@ Figma design file for this project: https://www.figma.com/design/2boMluET8uU0YaN
 - 🎨 Custom **Figma-designed** frame assets (outer frame + inner calendar frame)
 - 🖱️ **Draggable** window using `-webkit-app-region: drag`
 - 🔒 **Fixed size**, non-resizable and non-maximizable
-- 🔤 Custom pixel font (**Pixeboy**) for a retro calendar feel
 
 ---
 
@@ -39,7 +38,6 @@ Figma design file for this project: https://www.figma.com/design/2boMluET8uU0YaN
 khai-calendar/
 ├── assets/
 │   ├── Outer_frame_pic.png     # Background wallpaper/outer decoration
-│   ├── outer_frame.png         # Blue rounded outer frame of the app
 │   └── frame_design.png        # Pink/red inner calendar frame
 ├── index.html                  # App HTML structure
 ├── style.css                   # All styling
